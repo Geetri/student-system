@@ -1,0 +1,12 @@
+body { font: 16px/1.5 'Trebuchet MS', sans-serif; background: #eef3f1; color: #14302b; margin: 0; }
+main { max-width: 60rem; margin: auto; padding: 1rem; }
+h1 { font-family: Georgia, serif; border-bottom: 4px double #9b2f45; }
+form { display: grid; gap: .6rem; max-width: 24rem; margin-bottom: 1rem; }
+label { display: grid; }
+input, button { font: inherit; padding: .45rem .7rem; border: 1px solid #14302b; border-radius: 3px; }
+button { background: #14302b; color: #fff; cursor: pointer; margin-right: .4rem; }
+:focus-visible { outline: 3px solid #9b2f45; }
+[role=alert] { color: #9b2f45; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: .5rem; border-bottom: 1px solid #b7ccc5; }
